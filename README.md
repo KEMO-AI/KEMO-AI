@@ -1,44 +1,57 @@
-<h2>Hey 👋, I'm <a href="https://www.linkedin.com/in/kareem-ashraf-7ba7a73aa">Karim Ashraf</a></h2>
-<p>I'm an <strong>Artificial Intelligence Student</strong> and Data & Systems Enthusiast based in 🌁 Egypt. Currently working on data analysis projects, building structured algorithms, and exploring machine learning models.</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/kareem-ashraf-7ba7a73aa"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=LinkedIn&logoColor=white" alt="LinkedIn Badge"></a>
-  <a href="https://github.com/KEMO-AI"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=GitHub&logoColor=white" alt="GitHub Badge"></a>
+<h1 align="center">Hey 👋, I'm <a href="https://www.linkedin.com/in/kareem-ashraf-7ba7a73aa">Karim Ashraf</a></h1>
+<p align="center">
+  <strong>Artificial Intelligence Student</strong> | Data & Systems Enthusiast based in 🌁 Egypt<br>
+  <em>Currently working on data analysis projects, building structured algorithms, and exploring machine learning models.</em>
 </p>
 
-<h2>⚡️ A Few Quick Facts</h2>
-<ul>
-  <li>🔭 I’m currently working on <strong>Data Science & Analytics Projects</strong>.</li>
-  <li>🧐 Learning about <strong>Machine Learning</strong>, <strong>Data Pipelines</strong>, and <strong>System Architecture</strong>.</li>
-  <li>👨‍💻 Most of my open-source work is hosted on <a href="https://github.com/KEMO-AI">GitHub</a>.</li>
-  <li>📝 I write technical series and breakdown frameworks like <strong>#KnowledgeToSystems</strong>.</li>
-  <li>💬 Ping me about <strong>Python, SQL, Data Analysis, and AI concepts</strong>.</li>
-  <li>🎉 Fun Fact: I turn complex technical topics into step-by-step algorithms!</li>
-</ul>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kareem-ashraf-7ba7a73aa">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/KEMO-AI">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-<h2>🚀 Tools & Technologies</h2>
+---
+
+### ⚡️ Quick Overview
+
+- 🔭 **Focus Area:** Working on **Data Science & Analytics Projects**
+- 🧐 **Learning Path:** Machine Learning, Data Pipelines, and System Architecture
+- 📝 **Content Creation:** Authoring technical series and breakdown frameworks like **#KnowledgeToSystems**
+- 💬 **Let's Talk About:** Python, SQL, Data Analysis, Power BI, and AI concepts
+- 🎉 **Fun Fact:** I turn complex technical topics into step-by-step algorithms!
+
+---
+
+### 🚀 Tools & Technologies
+
 <p align="left">
-  <!-- Programming Languages -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="30" />
-  
-  <!-- Data Science, Analytics & Databases -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server" width="30" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="30" />
-
-  <!-- Tools & Environment -->
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d0/Google_Colaboratory_SVG_Logo.svg" alt="Google Colab" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code" width="30" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="30" />
+  <!-- Languages -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <br>
+  <!-- Data & Analytics -->
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <br>
+  <!-- Tools -->
+  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-<h2>📊 GitHub Stats</h2>
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=KEMO-AI&show_icons=true&theme=radial" alt="GitHub Stats" />
+---
+
+### 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KEMO-AI&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEMO-AI&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
