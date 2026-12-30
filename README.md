@@ -1,63 +1,36 @@
-<h1 align="center">Hey 👋, I'm <a href="https://www.linkedin.com/in/kareem-ashraf-7ba7a73aa">Karim Ashraf</a></h1>
-<p align="center">
-  <strong>Artificial Intelligence Student</strong> | Data & Systems Enthusiast based in 🌁 Egypt<br>
-  <em>Currently working on data analysis projects, building structured algorithms, and exploring machine learning models.</em>
-</p>
+# Hi 👋 I'm Kareem Ashraf
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/kareem-ashraf-7ba7a73aa">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/KEMO-AI">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+**AI & Data Science student at Badr University in Assiut** · Focused on Data Science and Data Analysis
+
+I learn by building. My projects cover the data journey: cleaning and analyzing data, building pipelines, training models, and searching through text.
+
+[LinkedIn](https://www.linkedin.com/in/kareem-ashraf-7ba7a73aa)
 
 ---
 
-### ⚡️ Quick Overview
+## 📌 Selected Projects
 
-- 🔭 **Focus Area:** Working on **Data Science & Analytics Projects**
-- 🧐 **Learning Path:** Machine Learning, Data Pipelines, and System Architecture
-- 📝 **Content Creation:** Authoring technical series and breakdown frameworks like **#KnowledgeToSystems**
-- 💬 **Let's Talk About:** Python, SQL, Data Analysis, Power BI, and AI concepts
-- 🎉 **Fun Fact:** I turn complex technical topics into step-by-step algorithms!
-
----
-
-### 🚀 Tools & Technologies
-
-<p align="left">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <br>
-  <!-- Data Analysis & Visualization -->
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <br>
-  <!-- Business Intelligence & Databases -->
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <br>
-  <!-- Tools & Platforms -->
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+| Project | What it is | My part |
+|---|---|---|
+| **[RetailFX Data Pipeline](https://github.com/keroshohdy/--online-retail-data-engineering)** | Bronze / Silver / Gold pipeline for 1M+ retail transactions and exchange rates | With Keroles Shohdy: built the data layers and the test queries |
+| **[Potato Leaf Disease Classification](https://github.com/KEMO-AI/Potato-Leaf-Disease)** | CNN that classifies 3 leaf conditions. Macro F1: 0.964 on 323 test images | Team project: training, optimisation and overfitting analysis |
+| **Movie Plot Finder** | Search engine that finds movies from a plot description (5,000 movies, Flask) | Team project: built the inverted index and worked on testing |
+| **Retail Sales Dashboard** | Interactive Power BI dashboard on 76,000+ sales records | Solo project |
+| **[Customer Churn Analysis](https://github.com/KEMO-AI/Customer-Churn-Analysis)** | Data quality, cleaning and customer segmentation on synthetic data | Solo lab project |
+| **[FIFA 2019 Data Analysis](https://github.com/KEMO-AI/Fifa2019-Data-Analysis)** | EDA and regression to estimate player value (158 top-rated players) | Solo project |
 
 ---
 
-### 📊 GitHub Activity
+## 🧠 Knowledge to Systems
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KEMO-AI&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KEMO-AI&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+I turn long content (podcasts, lectures, courses) into clear frameworks and workflows that people can use. I also run a learning community with 200+ members.
+
+## 🌱 Currently
+
+Building stronger Data Science foundations, and exploring AI Systems, Automation and Knowledge Engineering.
+
+## 🛠️ Tools I've used
+
+**Data:** Python · SQL · Pandas · NumPy · Excel · Power BI
+**ML & DL:** scikit-learn · TensorFlow / Keras
+**Engineering:** SQLite · Flask · Git · Jupyter · Google Colab
